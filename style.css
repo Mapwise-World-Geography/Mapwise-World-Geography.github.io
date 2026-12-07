@@ -1,0 +1,13 @@
+:root{--brand:#1666AA;--tint:#E3EEF8;--ink:#14202B;--muted:#5A6672;--paper:#FAFBFC;--card:#fff;--line:#E1E6EB}
+@media (prefers-color-scheme:dark){:root{--brand:#65B4E9;--tint:#273949;--ink:#E8EEF3;--muted:#9AA7B3;--paper:#10171F;--card:#17212B;--line:#26323D}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 ui-rounded,"SF Pro Rounded",-apple-system,system-ui,sans-serif}
+header,main,footer{max-width:720px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;justify-content:space-between;padding-top:22px;padding-bottom:10px}
+.logo{font-weight:700;font-size:20px;color:var(--ink);text-decoration:none}.logo span{color:var(--brand)}
+nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-size:15px}nav a:hover,nav a[aria-current]{color:var(--brand)}
+h1{font-size:34px;line-height:1.15;margin:28px 0 10px}h2{font-size:21px;margin:30px 0 6px}
+a{color:var(--brand)}.lead{font-size:19px;color:var(--muted)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;margin:18px 0}
+.btn{display:inline-block;background:var(--brand);color:#fff;padding:12px 20px;border-radius:12px;text-decoration:none;font-weight:600}
+@media (prefers-color-scheme:dark){.btn{color:#10171F}}
+ul.features{padding-left:20px}footer{color:var(--muted);font-size:14px;padding-top:30px;padding-bottom:40px;border-top:1px solid var(--line);margin-top:40px}
